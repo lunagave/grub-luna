@@ -1,0 +1,24 @@
+name: Subir zip temporal
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  subir:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Descargar zip del release temporal
+        run: |
+          curl -L -o grub-luna-launcher1.zip "https://github.com/lunagave/grub-luna/releases/download/temp-zip-transfer/grub-luna-launcher1.zip"
+          ls -l grub-luna-launcher1.zip
+          echo "430ba3534d9947767ef518899cfbb8c1c5565a35a83bc9cc35738d3376c72d4a  grub-luna-launcher1.zip" | sha256sum -c -
+      - name: Confirmar zip en main
+        run: |
+          git config user.name "lunagave"
+          git config user.email "lunagave@users.noreply.github.com"
+          git add grub-luna-launcher1.zip
+          git commit -m "Reemplazar grub-luna-launcher1.zip con versión corregida pkgrel=2"
+          git push origin main
