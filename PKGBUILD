@@ -1,7 +1,7 @@
 # Maintainer: Fernando <lunagave>
 pkgname=grub-luna
 pkgver=1.0
-pkgrel=1
+pkgrel=2
 pkgdesc="Personaliza tu GRUB, fácil, sin perderlo nunca"
 arch=('any')
 url="https://github.com/lunagave/grub-luna"
@@ -24,6 +24,16 @@ package() {
   install -Dm644 media-generation-grub-luna-instalador-paso1-gat-0-495f56c1-d29f-4f76-b53d-2d01f8e39382.webp "$pkgdir/usr/share/grub-luna/paso1.webp"
   install -Dm644 media-generation-grub-luna-instalador-paso2-0-3d175b6d-011a-4cb3-b1cd-a42609e09cbe.webp "$pkgdir/usr/share/grub-luna/paso2.webp"
   install -Dm644 media-generation-grub-luna-instalador-paso3-0-18937017-82fd-44d6-a909-795352141355.webp "$pkgdir/usr/share/grub-luna/paso3.webp"
-  install -Dm644 biblioteca/Anime_fondo_*.png -t "$pkgdir/usr/share/grub-luna/biblioteca/"
-  install -Dm644 biblioteca/Icono_*.png -t "$pkgdir/usr/share/grub-luna/biblioteca/"
+  # Biblioteca: vive en $startdir (~/Descargas tras unzip), NO en $srcdir,
+  # que solo tiene los 6 archivos de source=. Si no está, avisar y seguir.
+  if compgen -G "$startdir/biblioteca/Anime_fondo_*.png" > /dev/null; then
+    install -Dm644 "$startdir"/biblioteca/Anime_fondo_*.png -t "$pkgdir/usr/share/grub-luna/biblioteca/"
+  else
+    echo "Aviso: no se encontró $startdir/biblioteca/Anime_fondo_*.png, se sigue sin imágenes de fondo."
+  fi
+  if compgen -G "$startdir/biblioteca/Icono_*.png" > /dev/null; then
+    install -Dm644 "$startdir"/biblioteca/Icono_*.png -t "$pkgdir/usr/share/grub-luna/biblioteca/"
+  else
+    echo "Aviso: no se encontró $startdir/biblioteca/Icono_*.png, se sigue sin iconos."
+  fi
 }
