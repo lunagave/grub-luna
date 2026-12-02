@@ -1,3 +1,5 @@
+![Luna mosaico de bienvenida](luna-mosaico-bienvenida.webp)
+
 # 🌙 grub-luna v1.0
 Personaliza tu GRUB, fácil, sin perderlo nunca.
 Basada en grub-customizer solo como información, crédito a Daniel Richter, su autor original.
