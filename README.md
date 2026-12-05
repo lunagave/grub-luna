@@ -129,3 +129,11 @@ sudo apt remove --purge grub-luna
 > **Nota:** No borres `/etc/default/grub` ni `/boot/grub` a mano. Restaurar lo deja como nuevo.
 
 ↩️ Restaurar GRUB anteriormente / originalmente: en el programa, con un solo botón, Restaurar GRUB originalmente, deja el GRUB como nuevo, como antes.
+
+---
+
+## 📦 AppImage
+
+[![Descargar AppImage](https://lunagave.info/wp-content/uploads/2026/12/appimage-boton.png)](https://lunagave.info/wp-content/uploads/2026/12/grub-luna-1.0-x86_64.appimage)
+
+**AppImage:** un solo archivo, sin instalar y sin comandos. Bájalo, dale permiso de ejecución y doble clic. Funciona en cualquier distro Linux.
