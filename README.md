@@ -56,6 +56,10 @@ grub-luna funciona sin perder el GRUB, con un solo botón se restaura como nuevo
 - Tipografías: fuentes del sistema o .pf2
 - Archivos del sistema: /etc/default/grub, /etc/grub.d/, /boot/grub/grub.cfg, /boot/grub/themes/
 
+## 💻 Comandos
+
+Próximamente
+
 ## 🗑️ Borrar grub-luna sin dañar tu GRUB original
 
 Para borrar grub-luna sin dañar tu GRUB original, sigue este orden:
@@ -82,3 +86,7 @@ Debian/Ubuntu:
 
 ---
 
+
+## 📦 Repositorio propio
+
+Próximamente
