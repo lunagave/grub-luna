@@ -66,6 +66,34 @@ Copia y pega este solo comando: agrega el repositorio Luna e instala grub-luna:
 echo 'deb [arch=all trusted=yes] https://lunagave.info/repo/debian stable main' | sudo tee /etc/apt/sources.list.d/lunagave.list >/dev/null && sudo apt update && sudo apt install -y grub-luna
 ```
 
+## ⬆️ Actualizar grub-luna
+
+### <img src="https://cdn.simpleicons.org/archlinux/1793D1" alt="Logo de Arch Linux" width="28" height="28"> Arch Linux y derivados
+
+```bash
+sudo pacman -Syu grub-luna
+```
+
+### <img src="https://cdn.simpleicons.org/debian/A81D33" alt="Logo de Debian" width="28" height="28"> Debian / Ubuntu y derivados (.deb)
+
+```bash
+sudo apt update && sudo apt install --only-upgrade -y grub-luna
+```
+
+## 🚀 Abrir el programa
+
+### <img src="https://cdn.simpleicons.org/archlinux/1793D1" alt="Logo de Arch Linux" width="28" height="28"> Arch Linux y derivados
+
+```bash
+grub-luna
+```
+
+### <img src="https://cdn.simpleicons.org/debian/A81D33" alt="Logo de Debian" width="28" height="28"> Debian / Ubuntu y derivados (.deb)
+
+```bash
+grub-luna
+```
+
 ## 🗑️ Borrar grub-luna
 
 Para borrar grub-luna de forma segura: primero pulsa **Restaurar GRUB originalmente** dentro de grub-luna y, después, desinstala el paquete:
