@@ -58,7 +58,7 @@ grub-luna funciona sin perder el GRUB, con un solo botón se restaura como nuevo
 
 ## 💻 Comandos
 
-### Arch
+### <img src="https://cdn.simpleicons.org/archlinux/1793D1" alt="Logo de Arch" width="24"> Arch
 Descarga `grub-luna-launcher1.zip` de este repo, descomprímelo, entra a la carpeta descomprimida y ejecuta:
 
 ```bash
@@ -66,7 +66,7 @@ unzip grub-luna-launcher1.zip
 makepkg -si
 ```
 
-### Debian/Ubuntu
+### <img src="https://cdn.simpleicons.org/debian/A81D33" alt="Logo de Debian" width="24"> Debian/Ubuntu (.deb)
 Descarga `grub-luna_1.0_all.deb` de este repo y ejecuta:
 
 ```bash
@@ -81,13 +81,13 @@ Para borrar grub-luna sin dañar tu GRUB original, sigue este orden:
 2. Después, actualiza GRUB.
 3. Por último, desinstala grub-luna.
 
-Arch:
+<img src="https://cdn.simpleicons.org/archlinux/1793D1" alt="Logo de Arch" width="24"> Arch:
 
 ```bash
 sudo pacman -R grub-luna
 ```
 
-Debian/Ubuntu:
+<img src="https://cdn.simpleicons.org/debian/A81D33" alt="Logo de Debian" width="24"> Debian/Ubuntu (.deb):
 
 ```bash
 sudo apt remove grub-luna
