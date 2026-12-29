@@ -58,7 +58,20 @@ grub-luna funciona sin perder el GRUB, con un solo botón se restaura como nuevo
 
 ## 💻 Comandos
 
-Próximamente
+### Arch
+Descarga `grub-luna-launcher1.zip` de este repo, descomprímelo, entra a la carpeta descomprimida y ejecuta:
+
+```bash
+unzip grub-luna-launcher1.zip
+makepkg -si
+```
+
+### Debian/Ubuntu
+Descarga `grub-luna_1.0_all.deb` de este repo y ejecuta:
+
+```bash
+sudo apt install ./grub-luna_1.0_all.deb
+```
 
 ## 🗑️ Borrar grub-luna sin dañar tu GRUB original
 
@@ -70,7 +83,15 @@ Para borrar grub-luna sin dañar tu GRUB original, sigue este orden:
 
 Arch:
 
+```bash
+sudo pacman -R grub-luna
+```
+
 Debian/Ubuntu:
+
+```bash
+sudo apt remove grub-luna
+```
 
 > **Nota:** No borres `/etc/default/grub` ni `/boot/grub` a mano. Restaurar lo deja como nuevo.
 
